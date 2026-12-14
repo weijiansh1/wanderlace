@@ -1,0 +1,1 @@
+import{A as a}from"./index-CKStx_1S.js";const s=a;function e(r){const t=`${r||""}`.trim();return t?t.startsWith("http://")||t.startsWith("https://")||t.startsWith("data:")?t:t.startsWith("/")?`${s}${t}`:`${s}/${t}`:""}function n(r){return(r||[]).map(t=>e(t)).filter(Boolean)}export{n as a,e as r};

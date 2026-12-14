@@ -1,0 +1,1 @@
+import{g as r,p as a}from"./index-CKStx_1S.js";const i={throwBottle:async t=>await a("/bottle/throw",t),receiveBottle:async(t,e,o)=>await a("/bottle/receive",{user_id:Number(t),lat:e,lng:o}),getMine:async(t,e="all")=>await r(`/bottle/mine?user_id=${t}&scope=${e}`,!1),getTrajectory:async t=>await r(`/bottle/trajectory/${t}`)};export{i as b};
